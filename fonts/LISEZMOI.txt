@@ -1,0 +1,9 @@
+Polices auto-hébergées de L’Éveil du Code
+==========================================
+- Inter (texte)         : https://github.com/rsms/inter               - licence SIL Open Font License 1.1
+- JetBrains Mono (code) : https://github.com/JetBrains/JetBrainsMono   - licence SIL Open Font License 1.1
+
+Ces fichiers sont servis directement par le dépôt : aucune requête vers un service externe
+(pas de Google Fonts, pas de CDN), donc aucune donnée (adresse IP) n'est transmise à un tiers.
+La licence OFL autorise l'utilisation et la redistribution ; les fichiers LICENSE-*.txt
+doivent rester avec les polices.
