@@ -52,7 +52,7 @@ L'enseignant peut débloquer tous les niveaux de l'éveil du code en utilisant l
 
 Le site est accessible en ligne à l'adresse suivante :
 
-👉 (https://profaucarre.github.io/L_eveil_du_code/)[https://profaucarre.github.io/L_eveil_du_code/]
+👉 [https://profaucarre.github.io/L_eveil_du_code/](https://profaucarre.github.io/L_eveil_du_code/)
 
 Il est hébergé sur Github.
 
